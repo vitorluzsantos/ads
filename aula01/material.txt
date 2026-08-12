@@ -1,0 +1,18 @@
+Analise de Sistemas 
+
+Pra que serve =>
+	validar o sitsema para o cliente antes de codas.
+	realizar a modelagem do sistema
+	entender as relações e interações entre as partes.
+
+Influenciadores externos =>
+	mercado, competição, clientes e usuarios, economia finanças, avanços tecnologicos, avançoes cientificos.
+
+Requisitos =>
+	São funçoes, recursos e restrições.
+	*Abrangem todas as coisas que precisam ser atnedidos para o produto final.
+
+Expiral de Requisitos =>
+	Estudo de viabilidade
+	Requisitos do usuarios
+	Requisitos do sistema
